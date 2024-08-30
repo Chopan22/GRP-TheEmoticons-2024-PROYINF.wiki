@@ -13,5 +13,5 @@ Los elementos trabajados son los siguientes:
 
 # Segundo Semestre 2024-02
 
-- [Autoevaluación](https://github.com/Chopan22/GRP-TheEmoticons-2024-PROYINF/wiki/Autoevaluaci%C3%B3n)
+- [Autoevaluación de estados](https://github.com/Chopan22/GRP-TheEmoticons-2024-PROYINF/wiki/Autoevaluaci%C3%B3n)
 - [Riesgos identificados](https://github.com/Chopan22/GRP-TheEmoticons-2024-PROYINF/wiki/Riesgos-identificados)
