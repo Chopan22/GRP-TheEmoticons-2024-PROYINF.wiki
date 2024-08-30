@@ -5,6 +5,11 @@ Los elementos trabajados son los siguientes:
 - [Objetivos y Criterios de Éxito](Objetivos-y-Criterios-de-Exito)
 - [Actores Relevantes y Diagrama de Contexto](Actores-Relevantes-y-Diagrama-de-Contexto)
 - [Modelo de Dominio](Modelo-de-Dominio)
+- [Diagrama de Secuencia](https://github.com/Chopan22/GRP-TheEmoticons-2024-PROYINF/wiki/Diagrama-de-Secuencia)
+- [MVC](https://github.com/Chopan22/GRP-TheEmoticons-2024-PROYINF/wiki/MVC)
+- [Resultados Finales](https://github.com/Chopan22/GRP-TheEmoticons-2024-PROYINF/wiki/Resultados-Finales)
+- [Servicios](https://github.com/Chopan22/GRP-TheEmoticons-2024-PROYINF/wiki/Servicios)
+- [Stack Actual](https://github.com/Chopan22/GRP-TheEmoticons-2024-PROYINF/wiki/Stack-Actual)
 
 # Segundo Semestre 2024-02
 
