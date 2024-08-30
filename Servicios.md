@@ -1,0 +1,3 @@
+Codeconvergence hará uso de Express.js, un framework web para Node.js el cual construirá un APIRESTful para así separar el proyecto (frontend & backend), esto nos facilita el desarrollo, mantenimiento y escalabilidad de la aplicación, además, se pensó en Express.js dada su compatibilidad con las bases de datos ya sea MySQL, SQLite, MongoDB, etc. Como grupo decidimos utilizar MongoDB como base de datos dado que como comentamos en la entrega anterior, necesitamos una base de datos para almacenar los datos de Login, Signup, pacientes, entre otros.  
+
+![image](https://github.com/Chopan22/GRP-CodeConvergence-2024-PROYINF/assets/103473037/50d64595-5630-423c-9212-71fe2fc5f564)
