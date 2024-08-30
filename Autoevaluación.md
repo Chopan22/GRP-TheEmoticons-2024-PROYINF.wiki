@@ -9,4 +9,4 @@ En la siguiente sección se mostrará el estado evaluado para cada Alpha en nues
 
 ### Forma de trabajo: Foundation Established
 
-![](https://github.com/Chopan22/GRP-TheEmoticons-2024-PROYINF/blob/main/Imagenes/way.png)
+![](https://github.com/Chopan22/GRP-TheEmoticons-2024-PROYINF/blob/main/Imagenes/2ewew.png)
