@@ -37,7 +37,13 @@ Es por ello que nos encontramos en este estado del alpha.
 
 
 
-### Oportunidad: Value Established
+### Oportunidad: Viable
+
+En el contexto de la oportunidad, nos encontramos en el estado viable, ya que se ha cuantificado la mejora en el implementar esta solución (dado el contexto de salud mundial) y se han considerado las limitaciones/viabilidad de la implementación de la misma . Por otro lado, nos encontramos en este estado dado que nos falta el punto:
+
+* El representante está contento con su participación.
+
+Esto dado que los representantes de las partes interesadas no están satisfechos con nuestro trabajo, esto por no haber trabajado todavía en el código de la solución (en el contexto de este nuevo equipo y del nuevo semestre que ha iniciado).
 
 
 
