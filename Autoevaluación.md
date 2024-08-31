@@ -31,7 +31,12 @@ En la siguiente sección se mostrará el estado evaluado para cada Alpha en nues
 
 ### Requisitos: Bounded
 
-Nos encontramos en este estado ya que tenemos varios puntos a trabajar respecto a los requerimientos del sistema
+Nos encontramos en este estado ya que tenemos varios puntos a trabajar respecto a los requerimientos del sistema, estos son: 
+
+* Acordar formato de requisitos.
+* Implementar gestión de requisitos.
+* Crear esquema de priorización claro.
+* Identificar y considerar restricciones.
 
 ### Sistema Software: Architecture Selected
 
