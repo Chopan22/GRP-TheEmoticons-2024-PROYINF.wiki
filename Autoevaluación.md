@@ -42,6 +42,9 @@ La justificación de este estado se basa en que si bien constamos con una base d
 
 ### Sistema Software: Architecture Selected
 
+Nos encontramos en este estado ya que tenemos un punto a trabajar respecto a los requerimientos del sistema, este es: 
 
 
-* 
+* Tomar decisiones sobre la organización del sistema.
+
+Encontrarnos en este estado ocurre esencialmente por la conformación del nuevo equipo y su familiarización con el proyecto, por ello nos encontramos con la necesidad de definir la organización del sistema para poder avanzar al siguiente estado.
