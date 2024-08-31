@@ -12,3 +12,5 @@ Estamos en una etapa inicial del proceso, donde nuestros esfuerzos están enfoca
 ### Forma de trabajo: Foundation Established
 
 ![](https://github.com/Chopan22/GRP-TheEmoticons-2024-PROYINF/blob/main/Imagenes/eval/way.jpg)
+
+Nuestra forma de trabajo se encuentra en la etapa "Foundation Established". En esta fase, hemos consolidado los elementos esenciales que sustentan nuestro proyecto. Contamos con un equipo bien definido, un plan de acción claro y los recursos necesarios para avanzar. Las bases metodológicas y estratégicas ya están establecidas, lo que nos permite enfocarnos en la ejecución.
