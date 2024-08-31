@@ -28,3 +28,18 @@ En la siguiente sección se mostrará el estado evaluado para cada Alpha en nues
 
 
 * Nuestra forma de trabajo se encuentra en la etapa "Foundation Established". En esta fase, hemos consolidado los elementos esenciales que sustentan nuestro proyecto. Contamos con un equipo bien definido, un plan de acción claro y los recursos necesarios para avanzar. Las bases metodológicas y estratégicas ya están establecidas, lo que nos permite enfocarnos en la ejecución.
+
+
+## Cliente
+
+
+
+
+
+
+
+
+## Solución
+
+
+## Esfuerzo
