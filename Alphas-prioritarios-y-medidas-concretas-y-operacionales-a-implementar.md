@@ -8,6 +8,8 @@ Dado los estados de un alpha, este se encontraría en el estado "Arquitectura Se
 
 * Tomar decisiones sobre la organización del sistema.
 
+En el contexto del equipo conformado este semestre, nos encontramos un equipo conformado por estudiantes nuevos en el proyecto y otros que continuan lo hecho el semestre pasado. Es por ello que como medida concreta y operacional, decidimos realizar reuniones periódicas donde se aborden temáticas referentes al desarrollo del software y las tareas asignadas, priorizando una asignación en tareas de tamaño medio/bajo, de tal manera de seguir un ritmo de trabajo constante. Además, seguir un desarrollo iterativo incremental.
+
 
 ##  Requisitos
 
@@ -20,4 +22,4 @@ Dado los estados de un alpha, este se encontraría en el estado "Encerrado", den
 * Crear esquema de priorización claro.
 * Identificar y considerar restricciones. 
 
-En el contexto del equipo conformado este semestre, nos encontramos un equipo conformado por estudiantes nuevos en el proyecto y otros que continuan lo hecho el semestre pasado. Es por ello que presentamos el desafío de poder generar un equipo de trabajo responsable con los objetivos del proyecto. Es por ello que como medida concreta y operacional, decidimos realizar reuniones periódicas donde se aborden temáticas referentes a los requisitos y como los vamos a abordar, priorizando una asignación en tareas de tamaño moderado para poder afrontar todos los requisitos del sistema.
+Como se mencionó anteriormente, nos encontramos un equipo conformado por estudiantes nuevos en el proyecto y otros que continuan lo hecho el semestre pasado. Es por ello que presentamos el desafío de poder generar un equipo de trabajo responsable con los objetivos del proyecto. Es por ello que como medida concreta y operacional, decidimos realizar reuniones periódicas donde se aborden temáticas referentes a los requisitos y como los vamos a abordar, para así darle una solución acorde a las necesidades del cliente.
