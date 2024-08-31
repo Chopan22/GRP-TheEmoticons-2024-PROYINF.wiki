@@ -51,4 +51,4 @@ En esta sección, exploraremos los riesgos identificados durante el desarrollo d
 3. Baja escalabilidad del sistema.
 4. Retrasos en las entregas de los Hitos.
 5. Retrasos en la implementación del buscador de información.
-6. Dependencia de terceros para herramientas y bibliotecas de DICOM.
+6. Problemas de Comunicación en el Equipo de Desarrollo
