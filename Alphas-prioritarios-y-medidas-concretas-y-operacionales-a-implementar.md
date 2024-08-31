@@ -8,6 +8,7 @@ La importancia de este alpha radica en que en él se encuentra la solución que 
 
 ##  Requisitos
 
+La importancia de este alpha radica en que en él se encuentra la base para la creación de un software que responda a todas las necesidades del interesado(stakeholder). También la correcta definición de los requisitos del sistema nos permiten planificar de mejor manera el proceso del desarrollo del software y por ende, mejorar el rendimiento del equipo envuelto en el desarrollo del software.
 
 Dado los estados de un alpha, este se encontraría en el estado "Encerrado", dentro de los puntos a trabajar para poder avanzar al siguiente estado, se encuentran:
 
