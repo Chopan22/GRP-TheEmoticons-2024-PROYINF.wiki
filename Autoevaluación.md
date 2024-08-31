@@ -20,10 +20,17 @@ En la siguiente sección se mostrará el estado evaluado para cada Alpha en nues
 
 ## Cliente
 
+### Interesado: Involved
+
+Dado que nos encontramos en el segundo semestre del proyecto y que se nos han indicado los nuevos requisitos del sistema hace poco, no hemos podido desarrollar el software en el apartado de la generación de código, por lo que no contamos con feedback de este semestre. Dado este contexto, nos falta el siguiente punto:
+
+* Retroalimentación y decisiones oportunas proporcionadas
+
+Es por ello que nos encontramos en este estado del alpha del interesado(stakeholder).
 
 
 
-
+### Oportunidad:
 
 
 
