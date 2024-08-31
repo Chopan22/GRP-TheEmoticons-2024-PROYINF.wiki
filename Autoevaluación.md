@@ -29,4 +29,12 @@ En la siguiente sección se mostrará el estado evaluado para cada Alpha en nues
 
 ## Solución
 
+### Requisitos: Bounded
 
+Nos encontramos en este estado ya que tenemos varios puntos a trabajar respecto a los requerimientos del sistema
+
+### Sistema Software: Architecture Selected
+
+
+
+* 
