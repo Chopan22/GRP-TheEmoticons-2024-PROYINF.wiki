@@ -20,9 +20,9 @@ En la siguiente sección se mostrará el estado evaluado para cada Alpha en nues
 ![](https://github.com/Chopan22/GRP-TheEmoticons-2024-PROYINF/blob/main/Imagenes/eval/wrok%20(1).jpg)
 
 * Nos encontramos en la etapa de trabajo denominada "Prepared". En este punto, estamos completamente listos para iniciar la ejecución del proyecto. puntos importantes:
-- Riesgo entendido, ya que los identificamos en este hito
-- Entendemos los recursos disponibles
-- Las tareas a seguir, hito 2, está identificado y priorizado
+- Riesgo entendido, ya que los identificamos en este hito.
+- Entendemos los recursos disponibles.
+- Las tareas a seguir, hito 2, está identificado y priorizado.
 
 
 ## Cliente
