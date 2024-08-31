@@ -26,7 +26,7 @@ Dado que nos encontramos en el segundo semestre del proyecto y que se nos han in
 
 * Retroalimentación y decisiones oportunas proporcionadas
 
-Es por ello que nos encontramos en este estado del alpha del interesado(stakeholder).
+Es por ello que nos encontramos en este estado del alpha.
 
 
 
