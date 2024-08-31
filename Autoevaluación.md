@@ -38,6 +38,8 @@ Nos encontramos en este estado ya que tenemos varios puntos a trabajar respecto 
 * Crear esquema de priorización claro.
 * Identificar y considerar restricciones.
 
+La justificación de este estado se basa en que si bien constamos con una base del primer semestre, nos encontramos con los desafíos de la extensión web obligatoria como necesidad por parte del interesado(stakeholder), esto implica mayor esfuerzo en la planificación de los requisitos. Esto sumado al nuevo equipo de trabajo y la necesidad de generar un ambiente ideal para poder abordar los nuevos desafíos y con ello los requisitos del sistema.
+
 ### Sistema Software: Architecture Selected
 
 
