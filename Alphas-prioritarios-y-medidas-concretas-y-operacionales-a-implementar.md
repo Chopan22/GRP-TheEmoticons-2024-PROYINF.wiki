@@ -1,5 +1,5 @@
-# Discuta brevemente los dos Alphas que su equipo considere más prioritarios y qué medidas concretas y operacionales implementaría para alcanzar el siguiente estado.
+En el siguiente punto se discutirá brevemente los dos Alphas más prioritarios para nuestro equipo y las medidas concretas y operacionales a implementar para alcanzar el siguiente estado.
 
-* Sistema de Software
+##  Sistema de Software
 
-* Requisitos
+##  Requisitos
