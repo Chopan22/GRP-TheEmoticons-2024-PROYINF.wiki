@@ -15,7 +15,14 @@ En la siguiente sección se mostrará el estado evaluado para cada Alpha en nues
 
 * Nuestra forma de trabajo se encuentra en la etapa "Foundation Established". En esta fase, hemos consolidado los elementos esenciales que sustentan nuestro proyecto. Contamos con un equipo bien definido, un plan de acción claro y los recursos necesarios para avanzar. Las bases metodológicas y estratégicas ya están establecidas, lo que nos permite enfocarnos en la ejecución.
 
+### Trabajo: Prepared
 
+![](https://github.com/Chopan22/GRP-TheEmoticons-2024-PROYINF/blob/main/Imagenes/eval/wrok%20(1).jpg)
+
+* Nos encontramos en la etapa de trabajo denominada "Prepared". En este punto, estamos completamente listos para iniciar la ejecución del proyecto. puntos importantes:
+- Riesgo entendido, ya que los identificamos en este hito
+- Entendemos los recursos disponibles
+- Las tareas a seguir, hito 2, está identificado y priorizado
 
 
 ## Cliente
