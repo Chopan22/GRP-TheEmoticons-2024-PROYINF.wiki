@@ -45,7 +45,7 @@ En esta sección, exploraremos los riesgos identificados durante el desarrollo d
    - **Estado del riesgo**: No activo.
 
 
-## Orden de Riesgos por Exposición
+## Orden de Riesgos por Impacto X Ocurrencia
 1. Fallas de seguridad en la protección de datos del Paciente.
 2. Mala experiencia de usuario (UX).
 3. Baja escalabilidad del sistema.
