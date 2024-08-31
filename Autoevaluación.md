@@ -37,7 +37,7 @@ Es por ello que nos encontramos en este estado del alpha.
 
 
 
-### Oportunidad:
+### Oportunidad: Value Established
 
 
 
