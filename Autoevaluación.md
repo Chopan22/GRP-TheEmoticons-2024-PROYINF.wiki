@@ -30,4 +30,3 @@ En la siguiente sección se mostrará el estado evaluado para cada Alpha en nues
 ## Solución
 
 
-## Esfuerzo
