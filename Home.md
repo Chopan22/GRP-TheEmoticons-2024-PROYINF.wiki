@@ -15,4 +15,8 @@ Los elementos trabajados son los siguientes:
 
 - [Autoevaluación de estados](https://github.com/Chopan22/GRP-TheEmoticons-2024-PROYINF/wiki/Autoevaluaci%C3%B3n)
 - [Alphas prioritarios y medidas concretas y operacionales a implementar](https://github.com/Chopan22/GRP-TheEmoticons-2024-PROYINF/wiki/Alphas-prioritarios-y-medidas-concretas-y-operacionales-a-implementar)
+- [Criterios de éxito](https://github.com/Chopan22/GRP-TheEmoticons-2024-PROYINF/wiki/Criterios-de-éxito)
+
+
+
 - [Riesgos identificados](https://github.com/Chopan22/GRP-TheEmoticons-2024-PROYINF/wiki/Riesgos-identificados)
