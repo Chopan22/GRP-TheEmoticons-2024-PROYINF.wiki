@@ -23,7 +23,6 @@ Los elementos trabajados son los siguientes:
 - [Actualización Objetivos](https://github.com/Chopan22/GRP-TheEmoticons-2024-PROYINF/wiki/Actualización-Objetivos)
 
 - [Riesgos identificados](https://github.com/Chopan22/GRP-TheEmoticons-2024-PROYINF/wiki/Riesgos-identificados)
+- [Modelo de Dominio Actualizado](https://github.com/Chopan22/GRP-TheEmoticons-2024-PROYINF/wiki/Modelo-de-Dominio-Actualizado)
+- [Actores Relevantes y Diagrama de Contexto Actualizado](https://github.com/Chopan22/GRP-TheEmoticons-2024-PROYINF/wiki/Actores-Relevantes-y-Diagrama-de-Contexto-Actualizado)
 
-- [Actores Relevantes y Diagrama de Contexto](Actores-Relevantes-y-Diagrama-de-Contexto)
-
-- [Modelo de Dominio](Modelo-de-Dominio)
