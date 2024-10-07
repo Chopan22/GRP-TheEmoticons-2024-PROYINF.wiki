@@ -13,7 +13,7 @@
 
 - **Paciente a Radiólogo/Tecnólogo Médico**: Un paciente puede interactuar con varios radiólogos (0..*).
 
--***Interacción con Software/BD**: Tanto médicos como radiólogos interactúan con el software que gestiona las imágenes DICOM (0..* a 1).
+- **Interacción con Software/BD**: Tanto médicos como radiólogos interactúan con el software que gestiona las imágenes DICOM (0..* a 1).
 
 Este modelo ilustra cómo se gestionan las relaciones y la información en el software
 
