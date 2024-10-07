@@ -14,4 +14,6 @@ La justificación de que el diagrama de contexto se mantenga igual que el semest
 - **Consistencia del Proyecto**: Dado que estamos trabajando en el mismo proyecto, la arquitectura y las interacciones entre los actores principales (tecnólogo médico, software y radiólogo) siguen siendo las mismas. Esta consistencia es fundamental para mantener una base sólida sobre la cual construir nuevas funcionalidades.
 - **Base Sólida para Nuevas Funcionalidades**: La estructura del diagrama de contexto proporciona un marco claro que describe cómo fluyen los datos y cómo interactúan los componentes del sistema. Conservar esta base nos permite añadir nuevas funcionalidades sin alterar el entendimiento del flujo existente de información.
 - **Reducción de Complejidad**: Mantener el mismo diagrama evita la confusión que podría surgir al introducir cambios innecesarios en un sistema que ya funciona correctamente. La simplicidad en la representación de la arquitectura ayuda a enfocar los esfuerzos en la implementación de las nuevas funcionalidades deseadas.
+
+
 En resumen, conservar el mismo diagrama de contexto permite avanzar en el proyecto de manera coherente, efectiva y alineada con los objetivos de mejora continua, sin perder de vista la estructura fundamental.
