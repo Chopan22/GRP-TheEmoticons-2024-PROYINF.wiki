@@ -4,3 +4,8 @@ Una vez que el software CodeConvergence haya entregado la información de la ima
 
 ![image](https://github.com/Chopan22/GRP-CodeConvergence-2024-PROYINF/assets/103473037/710e1f88-f21e-4cc4-a4a7-c499007acfea)
 
+El diagrama muestra la interacción entre el tecnólogo médico, el software, y el radiólogo.
+
+- El tecnólogo médico envía las imágenes DICOM al software para su procesamiento, junto con información técnica adicional.
+- El software procesa las imágenes y extrae información relevante de la cabecera DICOM, filtrándola y preparándola para el radiólogo.
+- El radiólogo recibe la información procesada, analiza las imágenes y, si es necesario, el software puede devolver información técnica al tecnólogo para un análisis más detallado.
