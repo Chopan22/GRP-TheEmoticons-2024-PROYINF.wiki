@@ -24,5 +24,6 @@ Los elementos trabajados son los siguientes:
 
 - [Riesgos identificados](https://github.com/Chopan22/GRP-TheEmoticons-2024-PROYINF/wiki/Riesgos-identificados)
 
+- [Actores Relevantes y Diagrama de Contexto](Actores-Relevantes-y-Diagrama-de-Contexto)
 
-
+- [Modelo de Dominio](Modelo-de-Dominio)
