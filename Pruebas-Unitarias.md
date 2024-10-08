@@ -4,6 +4,16 @@ Se diseñaron pruebas para verificar la funcionalidad de las historias de usuari
 
 ## **Prueba de Login**
 Este test validará que el proceso de inicio de sesión funcione correctamente, asegurando que los usuarios puedan acceder a sus cuentas de forma segura y eficiente.
+**Contexto de Ejecución**:
+- El test se ejecutará en un entorno de desarrollo o pruebas del sistema donde el proceso de autenticación de usuarios esté implementado.
+- La base de datos debe contener cuentas de usuario previamente registradas con credenciales válidas.
+- Se debe probar tanto con credenciales correctas como incorrectas para validar el comportamiento del sistema en ambos escenarios.
+
+
+
+
+
+
 
 ## **Prueba de Registro**
 Este test comprobará que el proceso de registro de nuevos usuarios se realice sin inconvenientes, garantizando que la información se almacene adecuadamente en la base de datos.
