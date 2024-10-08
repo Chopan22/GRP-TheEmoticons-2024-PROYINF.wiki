@@ -30,8 +30,28 @@ Este test validará que el proceso de inicio de sesión funcione correctamente, 
 
 
 **Salida Esperada**
+1. Caso 1: Credenciales Correctas:
+- El sistema debe redirigir al usuario a su página de inicio o dashboard.
+
+- Mostrar mensaje de éxito: "Inicio de sesión exitoso".
+
+- Establecer una sesión o token de autenticación válido.
 
 
+2. Caso 2: Credenciales Incorrectas (contraseña incorrecta):
+
+- El sistema debe mostrar un mensaje de error: "Usuario o contraseña incorrecta".
+
+- No se debe iniciar sesión ni generar una sesión/token de autenticación.
+
+3. Caso 3: Usuario no registrado:
+- El sistema debe mostrar un mensaje de error: "El usuario no está registrado".
+- No debe permitir el inicio de sesión ni generar un token de autenticación.
+
+4. Caso 4: Credenciales Vacías:
+- El sistema debe mostrar un mensaje de error: "Ingrese su correo electrónico y contraseña".
+
+- No se debe intentar procesar la autenticación.
 
 
 
