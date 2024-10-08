@@ -30,7 +30,7 @@ Este test validará que el proceso de inicio de sesión funcione correctamente, 
 
 
 **Salida Esperada**
-1. Caso 1: Credenciales Correctas:
+1. **Caso 1: Credenciales Correctas**:
 - El sistema debe redirigir al usuario a su página de inicio o dashboard.
 
 - Mostrar mensaje de éxito: "Inicio de sesión exitoso".
@@ -38,17 +38,17 @@ Este test validará que el proceso de inicio de sesión funcione correctamente, 
 - Establecer una sesión o token de autenticación válido.
 
 
-2. Caso 2: Credenciales Incorrectas (contraseña incorrecta):
+2. **Caso 2: Credenciales Incorrectas (contraseña incorrecta)**:
 
 - El sistema debe mostrar un mensaje de error: "Usuario o contraseña incorrecta".
 
 - No se debe iniciar sesión ni generar una sesión/token de autenticación.
 
-3. Caso 3: Usuario no registrado:
+3. **Caso 3: Usuario no registrado**:
 - El sistema debe mostrar un mensaje de error: "El usuario no está registrado".
 - No debe permitir el inicio de sesión ni generar un token de autenticación.
 
-4. Caso 4: Credenciales Vacías:
+4. **Caso 4: Credenciales Vacías**:
 - El sistema debe mostrar un mensaje de error: "Ingrese su correo electrónico y contraseña".
 
 - No se debe intentar procesar la autenticación.
@@ -57,6 +57,73 @@ Este test validará que el proceso de inicio de sesión funcione correctamente, 
 
 ## **Prueba de Registro**
 Este test comprobará que el proceso de registro de nuevos usuarios se realice sin inconvenientes, garantizando que la información se almacene adecuadamente en la base de datos.
+
+
+#### **Contexto de Ejecución**:
+- El test se ejecutará en un entorno de desarrollo o pruebas con conexión a la base de datos donde se almacenan los usuarios registrados.
+- Se probará el proceso de registro con diferentes combinaciones de inputs, validando que el sistema maneje correctamente tanto casos válidos como inválidos.
+- La base de datos debe estar preparada para permitir el almacenamiento de nuevos usuarios y no debe haber usuarios previamente registrados con los mismos correos electrónicos o nombres de usuario usados en las pruebas.
+
+#### **Inputs**:
+
+1. **Caso 1: Datos válidos**
+   - **Nombre de usuario**: `nuevoUsuario`
+   - **Correo electrónico**: `nuevo@example.com`
+   - **Contraseña**: `ContraseñaFuerte123`
+   - **Confirmación de contraseña**: `ContraseñaFuerte123`
+
+2. **Caso 2: Correo electrónico ya registrado**
+   - **Nombre de usuario**: `usuarioRepetido`
+   - **Correo electrónico**: `existente@example.com` (ya registrado)
+   - **Contraseña**: `ContraseñaFuerte123`
+   - **Confirmación de contraseña**: `ContraseñaFuerte123`
+
+3. **Caso 3: Contraseña débil**
+   - **Nombre de usuario**: `usuarioNuevo`
+   - **Correo electrónico**: `nuevo2@example.com`
+   - **Contraseña**: `123`
+   - **Confirmación de contraseña**: `123`
+
+4. **Caso 4: Campos vacíos**
+   - **Nombre de usuario**: (vacío)
+   - **Correo electrónico**: (vacío)
+   - **Contraseña**: (vacío)
+   - **Confirmación de contraseña**: (vacío)
+
+5. **Caso 5: Contraseña y confirmación no coinciden**
+   - **Nombre de usuario**: `usuarioDesajuste`
+   - **Correo electrónico**: `mismatch@example.com`
+   - **Contraseña**: `ContraseñaFuerte123`
+   - **Confirmación de contraseña**: `ContraseñaDiferente123`
+
+#### **Salida Esperada**:
+
+1. **Caso 1: Datos válidos**:
+   - El sistema debe registrar correctamente al usuario.
+   - Mensaje de éxito: "Registro completado con éxito".
+   - El usuario debe ser redirigido a la página de inicio de sesión o su dashboard.
+   - El nuevo usuario debe estar almacenado en la base de datos con las credenciales proporcionadas.
+
+2. **Caso 2: Correo electrónico ya registrado**:
+   - El sistema debe rechazar el registro.
+   - Mensaje de error: "El correo electrónico ya está registrado".
+   - No se debe crear una nueva cuenta en la base de datos.
+
+3. **Caso 3: Contraseña débil**:
+   - El sistema debe rechazar el registro.
+   - Mensaje de error: "La contraseña es demasiado débil".
+   - No se debe almacenar ninguna información en la base de datos.
+
+4. **Caso 4: Campos vacíos**:
+   - El sistema debe rechazar el registro.
+   - Mensaje de error: "Todos los campos son obligatorios".
+   - No se debe procesar el registro ni almacenar nada en la base de datos.
+
+5. **Caso 5: Contraseña y confirmación no coinciden**:
+   - El sistema debe rechazar el registro.
+   - Mensaje de error: "Las contraseñas no coinciden".
+   - No se debe crear una cuenta ni almacenar nada en la base de datos.
+
 
 ## **Prueba de crear, modificar, eliminar pacientes**
 
