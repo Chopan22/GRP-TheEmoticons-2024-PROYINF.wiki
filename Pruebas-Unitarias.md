@@ -204,3 +204,39 @@ Este test verificará que el sistema permita a los usuarios crear nuevos pacient
 
 ## **Prueba de obtener pacientes**
 Este test validará la funcionalidad que permite a los usuarios, como los médicos o radiólogos, acceder a la lista de pacientes registrados en el sistema, garantizando que los datos se carguen correctamente y se muestren de manera eficiente.
+
+#### **Contexto de Ejecución**:
+- El test se ejecutará en un entorno de desarrollo o pruebas con acceso a la base de datos que contiene la información de los pacientes.
+- Los usuarios que tienen acceso a esta funcionalidad, como médicos o radiólogos, deben estar autenticados en el sistema.
+- Se verificará la correcta obtención de la lista de pacientes registrados y su visualización en la interfaz del usuario.
+
+#### **Inputs**:
+
+1. **Caso 1: Usuario autenticado (Médico o Radiólogo) con pacientes registrados**
+   - **Rol**: Médico o Radiólogo
+   - **Acción**: Solicitar lista de pacientes desde el sistema.
+
+2. **Caso 2: Usuario autenticado (Médico o Radiólogo) sin pacientes registrados**
+   - **Rol**: Médico o Radiólogo
+   - **Acción**: Solicitar lista de pacientes desde el sistema en una base de datos vacía.
+
+3. **Caso 3: Usuario no autorizado**
+   - **Rol**: Usuario sin privilegios (Ejemplo: Paciente)
+   - **Acción**: Intentar acceder a la lista de pacientes.
+
+#### **Salida Esperada**:
+
+1. **Caso 1: Usuario autenticado (Médico o Radiólogo) con pacientes registrados**:
+   - El sistema debe mostrar la lista de pacientes registrados con todos los campos relevantes (nombre, apellido, RUT, fecha de nacimiento, género).
+   - Mensaje: "Lista de pacientes cargada correctamente".
+   - La lista debe aparecer de manera ordenada y legible en la interfaz del usuario.
+
+2. **Caso 2: Usuario autenticado (Médico o Radiólogo) sin pacientes registrados**:
+   - El sistema debe mostrar un mensaje: "No hay pacientes registrados actualmente".
+   - La interfaz no debe mostrar ninguna lista de pacientes, ya que no hay datos en la base de datos.
+
+3. **Caso 3: Usuario no autorizado**:
+   - El sistema debe denegar el acceso.
+   - Mensaje de error: "No tiene permiso para acceder a esta funcionalidad".
+   - El usuario no debe ver ninguna información relacionada con los pacientes.
+
