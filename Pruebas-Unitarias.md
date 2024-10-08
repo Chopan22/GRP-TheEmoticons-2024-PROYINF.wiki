@@ -1,5 +1,5 @@
 # Desarrollo de Pruebas:
-- Se diseñaron pruebas para verificar la funcionalidad de las historias de usuario. Los tests se enfocan en:
+Se diseñaron pruebas para verificar la funcionalidad de las historias de usuario. Los tests se enfocan en:
 
 
 ## **Prueba de Login**
