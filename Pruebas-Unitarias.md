@@ -4,12 +4,32 @@ Se diseñaron pruebas para verificar la funcionalidad de las historias de usuari
 
 ## **Prueba de Login**
 Este test validará que el proceso de inicio de sesión funcione correctamente, asegurando que los usuarios puedan acceder a sus cuentas de forma segura y eficiente.
+
 **Contexto de Ejecución**:
 - El test se ejecutará en un entorno de desarrollo o pruebas del sistema donde el proceso de autenticación de usuarios esté implementado.
 - La base de datos debe contener cuentas de usuario previamente registradas con credenciales válidas.
 - Se debe probar tanto con credenciales correctas como incorrectas para validar el comportamiento del sistema en ambos escenarios.
 
+**Inputs**
+1. **Caso 1: Credenciales Correctas**
+- Correo electrónico/Usuario: _usuario@example.com_
+- Contraseña: _ContraseñaCorrecta123_
 
+2. **Caso 2: Credenciales Incorrectas (contraseña incorrecta)**
+- Correo electrónico/Usuario: _usuario@example.com_
+- Contraseña: _ContraseñaCorrecta123_
+
+3. **Caso 3: Usuario no registrado**
+- Correo electrónico/Usuario: _usuarioinexistente@example.com_
+- Contraseña: _Cualquiera123_
+
+4. **Caso 4: Credenciales Vacías**
+- Correo electrónico/Usuario: (vacío)
+- Contraseña:  (vacío)
+
+
+
+**Salida Esperada**
 
 
 
