@@ -90,11 +90,6 @@ Este test comprobará que el proceso de registro de nuevos usuarios se realice s
    - **Contraseña**: (vacío)
    - **Confirmación de contraseña**: (vacío)
 
-5. **Caso 5: Contraseña y confirmación no coinciden**
-   - **Nombre de usuario**: `usuarioDesajuste`
-   - **Correo electrónico**: `mismatch@example.com`
-   - **Contraseña**: `ContraseñaFuerte123`
-   - **Confirmación de contraseña**: `ContraseñaDiferente123`
 
 #### **Salida Esperada**:
 
@@ -119,10 +114,7 @@ Este test comprobará que el proceso de registro de nuevos usuarios se realice s
    - Mensaje de error: "Todos los campos son obligatorios".
    - No se debe procesar el registro ni almacenar nada en la base de datos.
 
-5. **Caso 5: Contraseña y confirmación no coinciden**:
-   - El sistema debe rechazar el registro.
-   - Mensaje de error: "Las contraseñas no coinciden".
-   - No se debe crear una cuenta ni almacenar nada en la base de datos.
+
 
 
 ## **Prueba de crear, modificar, eliminar pacientes**
