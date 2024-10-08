@@ -70,25 +70,21 @@ Este test comprobará que el proceso de registro de nuevos usuarios se realice s
    - **Nombre de usuario**: `nuevoUsuario`
    - **Correo electrónico**: `nuevo@example.com`
    - **Contraseña**: `ContraseñaFuerte123`
-   - **Confirmación de contraseña**: `ContraseñaFuerte123`
 
 2. **Caso 2: Correo electrónico ya registrado**
    - **Nombre de usuario**: `usuarioRepetido`
    - **Correo electrónico**: `existente@example.com` (ya registrado)
    - **Contraseña**: `ContraseñaFuerte123`
-   - **Confirmación de contraseña**: `ContraseñaFuerte123`
 
 3. **Caso 3: Contraseña débil**
    - **Nombre de usuario**: `usuarioNuevo`
    - **Correo electrónico**: `nuevo2@example.com`
    - **Contraseña**: `123`
-   - **Confirmación de contraseña**: `123`
 
 4. **Caso 4: Campos vacíos**
    - **Nombre de usuario**: (vacío)
    - **Correo electrónico**: (vacío)
    - **Contraseña**: (vacío)
-   - **Confirmación de contraseña**: (vacío)
 
 
 #### **Salida Esperada**:
