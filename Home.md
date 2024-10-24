@@ -26,4 +26,5 @@ Los elementos trabajados son los siguientes:
 - [Modelo de Dominio Actualizado](https://github.com/Chopan22/GRP-TheEmoticons-2024-PROYINF/wiki/Modelo-de-Dominio-Actualizado)
 - [Actores Relevantes y Diagrama de Contexto Actualizado](https://github.com/Chopan22/GRP-TheEmoticons-2024-PROYINF/wiki/Actores-Relevantes-y-Diagrama-de-Contexto-Actualizado)
 - [Pruebas Unitarias](https://github.com/Chopan22/GRP-TheEmoticons-2024-PROYINF/wiki/Pruebas-Unitarias)
+- [Concerns](https://github.com/Chopan22/GRP-TheEmoticons-2024-PROYINF/wiki/Pruebas-Unitarias)
 
