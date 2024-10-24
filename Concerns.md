@@ -11,7 +11,7 @@
 
 ##  Seguridad y privacidad (_Authorization, Resisting attacks_)
 
-**Concern**: El cumplimiento de los estándares de protección de datos personales de salud es crucial, dado que se trabaja con información médica sensible. El sistema debe asegurar la confidencialidad y evitar accesos no autorizados.
+**Concern**: El cumplimiento de los estándares de protección de datos personales de salud es crucial, dado que se trabaja con información médica sensible. El sistema debe asegurar la confidencialidad y evitar accesos no autorizados, como también el hecho de tener contraseñas robustas para resistir ataques como uno de fuerza bruta.
 
 
 # _Arquitectura_
