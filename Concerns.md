@@ -23,11 +23,11 @@
 
 ##  Rendimiento (_Performance_)
 
-**Impacto en la arquitectura**: Es crucial optimizar el manejo de datos para evitar latencias significativas. Esto implica decisiones sobre el uso de cachés, bases de datos distribuidas, y tecnologías de procesamiento en paralelo para manejar la carga creciente, como también el hecho de tener contraseñas robustas para resistir ciberataques como uno de fuerza bruta.​.
+**Impacto en la arquitectura**: Es crucial optimizar el manejo de datos para evitar latencias significativas. Esto implica decisiones sobre el uso de cachés, bases de datos distribuidas, y tecnologías de procesamiento en paralelo para manejar la carga creciente.
 
 ##  Seguridad y privacidad (_Authorization, Resisting attacks_)
 
-Impacto en la arquitectura: Requiere implementar mecanismos sólidos de autenticación, autorización y cifrado. También debe incluir auditoría de acceso y monitoreo de actividad sospechosa.
+Impacto en la arquitectura: Requiere implementar mecanismos sólidos de autenticación, autorización y cifrado. También debe incluir auditoría de acceso y monitoreo de actividad sospechosa, como también el hecho de tener contraseñas robustas para resistir ciberataques como uno de fuerza bruta.​
 
 
 # _Como lo abordamos_
