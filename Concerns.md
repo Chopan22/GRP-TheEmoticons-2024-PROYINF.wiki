@@ -11,7 +11,7 @@
 
 ##  Seguridad y privacidad (_Authorization, Resisting attacks_)
 
-**Concern**: El cumplimiento de los estándares de protección de datos personales de salud es crucial, dado que se trabaja con información médica sensible. El sistema debe asegurar la confidencialidad y evitar accesos no autorizados, como también el hecho de tener contraseñas robustas para resistir ciberataques como uno de fuerza bruta.
+**Concern**: El cumplimiento de los estándares de protección de datos personales de salud es crucial, dado que se trabaja con información médica sensible. El sistema debe asegurar la confidencialidad y evitar accesos no autorizados.
 
 
 # _Arquitectura_
@@ -23,7 +23,7 @@
 
 ##  Rendimiento (_Performance_)
 
-**Impacto en la arquitectura**: Es crucial optimizar el manejo de datos para evitar latencias significativas. Esto implica decisiones sobre el uso de cachés, bases de datos distribuidas, y tecnologías de procesamiento en paralelo para manejar la carga creciente​.
+**Impacto en la arquitectura**: Es crucial optimizar el manejo de datos para evitar latencias significativas. Esto implica decisiones sobre el uso de cachés, bases de datos distribuidas, y tecnologías de procesamiento en paralelo para manejar la carga creciente, como también el hecho de tener contraseñas robustas para resistir ciberataques como uno de fuerza bruta.​.
 
 ##  Seguridad y privacidad (_Authorization, Resisting attacks_)
 
