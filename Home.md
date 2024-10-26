@@ -27,4 +27,5 @@ Los elementos trabajados son los siguientes:
 - [Actores Relevantes y Diagrama de Contexto Actualizado](https://github.com/Chopan22/GRP-TheEmoticons-2024-PROYINF/wiki/Actores-Relevantes-y-Diagrama-de-Contexto-Actualizado)
 - [Pruebas Unitarias](https://github.com/Chopan22/GRP-TheEmoticons-2024-PROYINF/wiki/Pruebas-Unitarias)
 - [Concerns](https://github.com/Chopan22/GRP-TheEmoticons-2024-PROYINF/wiki/Concerns)
+- [Trabajo realizado](https://github.com/Chopan22/GRP-TheEmoticons-2024-PROYINF/wiki/Trabajo_realizado)
 
