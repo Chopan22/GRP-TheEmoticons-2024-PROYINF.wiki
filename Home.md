@@ -28,5 +28,6 @@ Los elementos trabajados son los siguientes:
 - [Pruebas Unitarias](https://github.com/Chopan22/GRP-TheEmoticons-2024-PROYINF/wiki/Pruebas-Unitarias)
 - [Concerns](https://github.com/Chopan22/GRP-TheEmoticons-2024-PROYINF/wiki/Concerns)
 
+- [Iteración HU](https://github.com/Chopan22/GRP-TheEmoticons-2024-PROYINF/wiki/Ite)
 
 
