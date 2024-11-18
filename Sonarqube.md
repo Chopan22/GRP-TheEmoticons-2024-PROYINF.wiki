@@ -18,6 +18,10 @@
 ![](https://github.com/Chopan22/GRP-TheEmoticons-2024-PROYINF/blob/main/Images_Wiki/measures.png)
 
 
+### Code
+![](https://github.com/Chopan22/GRP-TheEmoticons-2024-PROYINF/blob/main/Images_Wiki/code.png)
+
 ###
+
 
 
