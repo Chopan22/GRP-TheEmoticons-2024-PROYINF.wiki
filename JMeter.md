@@ -7,7 +7,7 @@
 ## Gráfico de barras
 El gráfico presentado es un gráfico con los tiempos de respuesta del login generado por Apache JMeter, que mide los tiempos de respuesta promedio para diferentes endpoints o funcionalidades de tu proyecto bajo prueba de carga.
 
-![Gráfico Jmeter](https://github.com/Chopan22/GRP-TheEmoticons-2024-PROYINF/blob/main/image_2024-11-17_230123204.png)
+![Gráfico Jmeter](https://github.com/Chopan22/GRP-TheEmoticons-2024-PROYINF/blob/main/Images_Wiki/image_2024-11-17_231544580.png)
 
 
 ### Ejes del gráfico:
@@ -53,8 +53,8 @@ El gráfico presentado es un gráfico con los tiempos de respuesta del login gen
 La tabla muestra los resultados obtenidos durante las pruebas de carga realizadas con Apache JMeter para evaluar el rendimiento de varios endpoints en la aplicación. A continuación, Se presentan dos conjuntos de resultados obtenidos de las pruebas de carga usando Apache JMeter:
 
 
-![Tabla Promedio tiempos de respuesta](https://github.com/Chopan22/GRP-TheEmoticons-2024-PROYINF/blob/main/image_2024-11-17_224142441.png)
-![Tabla Promedio tiempos de respuesta](https://github.com/Chopan22/GRP-TheEmoticons-2024-PROYINF/blob/main/image_2024-11-17_225016104.png)
+![Tabla Promedio tiempos de respuesta](https://github.com/Chopan22/GRP-TheEmoticons-2024-PROYINF/blob/main/Images_Wiki/image_2024-11-17_231418768.png)
+![Tabla Promedio tiempos de respuesta](https://github.com/Chopan22/GRP-TheEmoticons-2024-PROYINF/blob/main/Images_Wiki/image_2024-11-17_231448448.png)
 
 
 ### Explicación de las Columnas
@@ -119,7 +119,7 @@ La tabla muestra los resultados obtenidos durante las pruebas de carga realizada
 # Análisis del Gráfico de Tiempos de Respuesta
 
 
-![Gráfico de tiempo de respuesta](https://github.com/Chopan22/GRP-TheEmoticons-2024-PROYINF/blob/main/image_2024-11-17_225122436.png)
+![Gráfico de tiempo de respuesta](https://github.com/Chopan22/GRP-TheEmoticons-2024-PROYINF/blob/main/Images_Wiki/image_2024-11-17_231512960.png)
 
 
 ## **Contexto del Gráfico**
