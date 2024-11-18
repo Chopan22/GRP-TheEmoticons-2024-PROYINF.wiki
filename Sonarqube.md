@@ -1,7 +1,8 @@
 #Sonarqube
 
 ## Ejecución inspección de software 
-https://github.com/Chopan22/GRP-TheEmoticons-2024-PROYINF/blob/main/Images_Wiki/ejecucion.png
+![](https://github.com/Chopan22/GRP-TheEmoticons-2024-PROYINF/blob/main/Images_Wiki/ejecucion.png)
+
 
 ## Resultados inspección
 
