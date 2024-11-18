@@ -24,7 +24,7 @@
 
 # Criterios para elección del código a evaluar y corregir
 
-Dentro de la exploración de los resultados dados por Sonarqube, nos encontramos con temas relacionados a librerías y código que se escapa del código escrito por el equipo. Un ejemplo de esto es la cantidad de eventualidades con la carpeta node_modules, donde encontramos recomendaciones respecto a la escritura de archivos dentro de esa carpeta, dentro de otras cosas.
+Dentro de la exploración de los resultados dados por Sonarqube, nos encontramos con temas relacionados a librerías y código que se escapa del código escrito por el equipo. Un ejemplo de esto es la cantidad de eventualidades con la carpeta node_modules, donde encontramos recomendaciones respecto a la escritura de archivos dentro de esa carpeta.
 
 Es por esto que hemos notado que los inconvenientes de nuestro código se refieren a convenciones de los lenguajes y/o librerías utilizadas en cada caso.
 
@@ -32,7 +32,9 @@ Dado esto, nos enfocaremos en los inconvenientes referentes a los bugs de mayor 
 
 # Criterios
 
-### parámetros
+Siguiendo la idea del punto anterior, consideraremos las recomendaciones de mayor nivel y relevancia para el desarrollo de nuestro software:
+
+### Parámetros
 ![](https://github.com/Chopan22/GRP-TheEmoticons-2024-PROYINF/blob/main/Images_Wiki/parametro-filtro-js.png)
 
 ### reliability
