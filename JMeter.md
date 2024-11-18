@@ -12,15 +12,15 @@ El gráfico presentado es un gráfico con los tiempos de respuesta del login gen
 
 ### Ejes del gráfico:
 - **Eje X**: Diferentes funcionalidades o endpoints probados:
-  - `GetLogin`: Endpoint de inicio de sesión.
-  - `GetHome`: Página principal después del login.
-  - `GetPatients`: Acceso a la sección de pacientes.
+  - `Login`: Endpoint de inicio de sesión.
+  - `Home`: Página principal después del login.
+  - `Pacientes`: Acceso a la sección de pacientes.
 - **Eje Y**: Tiempo promedio de respuesta en **milisegundos**.
 
 ### Datos del gráfico:
-- **GetLogin** (login de usuarios): Tiempo promedio de respuesta es **3,450 ms** (3.45 segundos).
-- **GetHome**: Tiempo promedio de respuesta es **1,020 ms** (1.02 segundos).
-- **GetPatients**: Tiempo promedio es **931 ms** (0.93 segundos).
+- **Login** (login de usuarios): Tiempo promedio de respuesta es **1,984 ms** (1.98 segundos).
+- **Home**: Tiempo promedio de respuesta es **1,881 ms** (1.88 segundos).
+- **Pacientes**: Tiempo promedio es **1.904ms** (1.90 segundos).
 
 
 ## Contexto del Test de Rendimiento
@@ -28,24 +28,24 @@ El gráfico presentado es un gráfico con los tiempos de respuesta del login gen
 - La prueba se realizó con **500 usuarios concurrentes**, simulando una alta carga de tráfico en el sistema.
 - En una prueba anterior con **30 usuarios**, los tiempos fueron más bajos, lo que indica que el aumento de usuarios impacta negativamente en la capacidad de respuesta.
 
-### Resultados del Login (`GetLogin`):
+### Resultados del Login (`Login`):
 - **Tiempo promedio**: **3 segundos**.
 - **Tiempo máximo**: **5 segundos** (peor caso).
 - **Tiempo mínimo**: **2 segundos** (mejor caso).
 
 ### Observaciones:
-- El endpoint `GetLogin` tiene un tiempo de respuesta significativamente más alto que los otros endpoints, indicando que el proceso de autenticación es más intensivo en recursos (posiblemente debido a validaciones o consultas a la base de datos).
-- Los endpoints `GetHome` y `GetPatients` tienen tiempos de respuesta más bajos, mostrando que las operaciones después del login son más eficientes.
+- El endpoint `Login` tiene un tiempo de respuesta más alto que los otros endpoints, indicando que el proceso de autenticación es más intensivo en recursos (posiblemente debido a validaciones o consultas a la base de datos).
+- Los endpoints `Home` y `Pacientes` tienen tiempos de respuesta más bajos, mostrando que las operaciones después del login son más eficientes.
 
 
 
 ## Interpretaciónes
 ### 1. Identificar cuellos de botella en el login:
-- Revisamos el código y las configuraciones del endpoint `GetLogin`. Creemos que es posible que esté procesando más datos de los necesarios o realizando consultas redundantes a la base de datos.
+- Revisamos el código y las configuraciones del endpoint `Login`. Creemos que es posible que esté procesando más datos de los necesarios o realizando consultas redundantes a la base de datos.
 - Analizamos la infraestructura para garantizar que pueda manejar **500 usuarios concurrentes** sin degradar el rendimiento.
 
 ### 2. Escalar los recursos del sistema:
-- Consideraramos un **escalado horizontal** (agregar más servidores) o **vertical** (mejorar la capacidad de los servidores) si la optimización del código no es suficiente.
+- Como solución consideraramos, en un escenario real, un **escalado horizontal** (agregar más servidores) o **vertical** (mejorar la capacidad de los servidores) si la optimización del código no es suficiente.
 
 ---
 
@@ -55,9 +55,6 @@ La tabla muestra los resultados obtenidos durante las pruebas de carga realizada
 
 ![Tabla Promedio tiempos de respuesta](https://github.com/Chopan22/GRP-TheEmoticons-2024-PROYINF/blob/main/image_2024-11-17_224142441.png)
 ![Tabla Promedio tiempos de respuesta](https://github.com/Chopan22/GRP-TheEmoticons-2024-PROYINF/blob/main/image_2024-11-17_225016104.png)
-
-
-
 
 
 ### Explicación de las Columnas
