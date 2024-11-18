@@ -31,12 +31,12 @@
 
 ---
 
-## **Próximos Pasos para Mejoramiento de las HU**
+## **Posibles Próximos Pasos para Mejoramiento de las HU**
 1. **Revisión de Requerimientos:**
    - Validar si los criterios definidos cubren todas las necesidades del usuario final (el médico).
 
 2. **Estimación con Planning Poker:**
-   - Revaluar las HU considerando las dificultades y nuevas tareas identificadas. Asignar una escala de puntos de historia basada en la experiencia acumulada.
+   - Revaluar las HU considerando las dificultades y nuevas tareas identificadas. ya que algunas tareas fueron mas complejas de lo esperado.
 
 3. **Planificación del Desarrollo:**
    - Dividir las HU en tareas más pequeñas, priorizando las funcionalidades críticas.
