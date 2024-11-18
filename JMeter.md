@@ -86,6 +86,7 @@ La tabla muestra los resultados obtenidos durante las pruebas de carga realizada
 La prueba de carga reveló que el endpoint `GetLogin` tiene los tiempos de respuesta más altos y la mayor variabilidad, lo que puede indicar la necesidad de optimizaciones. Los endpoints `GetHome` y `GetPacientes` muestran un rendimiento más consistente, con tiempos de respuesta aceptables y una menor desviación estándar. Es recomendable investigar las posibles causas del alto tiempo de respuesta en `GetLogin` y optimizar su manejo de carga.
 
 
+![Gráfico de tiempo de respuesta](https://github.com/Chopan22/GRP-TheEmoticons-2024-PROYINF/blob/main/image_2024-11-17_225122436.png)
 
 
 
