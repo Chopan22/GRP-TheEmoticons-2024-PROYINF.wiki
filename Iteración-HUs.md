@@ -4,7 +4,7 @@
 ### **Estado Actual:** No Completada
 1. **Puntos Pendientes:**
    - Implementar la funcionalidad para filtrar imágenes DICOM basadas en los metadatos de la cabecera.
-   - Mostrar las imágenes relacionadas en una vista organizada (e.g., carpeta o base de datos) para facilitar la visualización.
+   - Mostrar las imágenes relacionadas en una vista organizada para facilitar la visualización.
    - Manejar resultados vacíos mostrando un mensaje amigable que sugiera revisar los criterios de búsqueda.
 
 2. **Plan de Mejoramiento:**
