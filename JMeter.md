@@ -7,7 +7,7 @@
 ## Gráfico de barras
 El gráfico presentado es un gráfico con los tiempos de respuesta del login generado por Apache JMeter, que mide los tiempos de respuesta promedio para diferentes endpoints o funcionalidades de tu proyecto bajo prueba de carga.
 
-![Gráfico Jmeter](https://github.com/Chopan22/GRP-TheEmoticons-2024-PROYINF/blob/main/image_2024-11-17_223744862.png)
+![Gráfico Jmeter](https://github.com/Chopan22/GRP-TheEmoticons-2024-PROYINF/blob/main/image_2024-11-17_230123204.png)
 
 
 ### Ejes del gráfico:
@@ -87,8 +87,38 @@ La tabla muestra los resultados obtenidos durante las pruebas de carga realizada
    - El tiempo promedio global de 1803 ms refleja la media de los tiempos de respuesta para todas las pruebas combinadas.
    - La desviación estándar global es 1318.36 ms, lo que indica una variabilidad considerable cuando se consideran todos los endpoints.
 
-### Conclusión
-La prueba de carga reveló que el endpoint `GetLogin` tiene los tiempos de respuesta más altos y la mayor variabilidad, lo que puede indicar la necesidad de optimizaciones. Los endpoints `GetHome` y `GetPacientes` muestran un rendimiento más consistente, con tiempos de respuesta aceptables y una menor desviación estándar. Es recomendable investigar las posibles causas del alto tiempo de respuesta en `GetLogin` y optimizar su manejo de carga.
+### Análisis Comparativo
+
+1. **Cantidad de Muestras (# Samples)**:
+   - En la **Tabla 1**, se realizaron 530 muestras para cada endpoint, sumando un total de 1590 muestras.
+   - En la **Tabla 2**, se incrementó significativamente el número de muestras a 15,000 por endpoint, totalizando 45,000 muestras. Esto implica una prueba de carga más intensiva en la segunda ronda.
+
+2. **Tiempo Promedio de Respuesta (Average)**:
+   - En la **Tabla 1**, el tiempo promedio para `GetLogin` es de 3459 ms, mientras que en la **Tabla 2** el tiempo promedio para `Login` disminuye a 1984 ms.
+   - Para `GetHome`/`Home`, el promedio sube ligeramente de 1020 ms en la **Tabla 1** a 1881 ms en la **Tabla 2**.
+   - En el endpoint `GetPacientes`/`Pacientes`, el tiempo promedio también aumenta de 931 ms en la **Tabla 1** a 1904 ms en la **Tabla 2**.
+   - Globalmente, el tiempo promedio pasa de 1803 ms en la **Tabla 1** a 1923 ms en la **Tabla 2**.
+
+3. **Tiempo Mínimo (Min)**:
+   - El mínimo tiempo de respuesta en la **Tabla 1** es significativamente bajo, con valores mínimos de 2 ms para `GetHome`. En la **Tabla 2**, el tiempo mínimo es ligeramente mayor, variando entre 14 ms y 161 ms dependiendo del endpoint.
+
+4. **Tiempo Máximo (Max)**:
+   - El tiempo máximo se incrementa en la **Tabla 2**, alcanzando hasta 6846 ms para `Login`, comparado con un máximo de 5068 ms en la **Tabla 1** para `GetLogin`.
+
+5. **Desviación Estándar (Std. Dev.)**:
+   - La desviación estándar disminuye para `Login` en la **Tabla 2** (793.48 ms) en comparación con `GetLogin` en la **Tabla 1** (914.68 ms), lo que sugiere una menor variabilidad en los tiempos de respuesta.
+   - Para los endpoints `Home` y `Pacientes`, la desviación estándar es ligeramente mayor en la **Tabla 2**, indicando una mayor dispersión en los tiempos de respuesta.
+
+
+### Conclusiones tablas
+
+- La segunda prueba (Tabla 2) muestra una reducción general en la variabilidad de `Login`, pero los tiempos promedio de respuesta para `Home` y `Pacientes` aumentaron. Esto podría deberse a la mayor cantidad de muestras y a la carga más intensa aplicada.
+- La variación en los tiempos máximos en la **Tabla 2** sugiere que la aplicación experimentó peaks de carga mayores, lo que puede haber revelado límites en la capacidad del sistema bajo condiciones de carga elevada.
+
+
+
+---
+
 
 
 ![Gráfico de tiempo de respuesta](https://github.com/Chopan22/GRP-TheEmoticons-2024-PROYINF/blob/main/image_2024-11-17_225122436.png)
