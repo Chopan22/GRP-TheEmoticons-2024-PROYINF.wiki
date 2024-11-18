@@ -43,10 +43,15 @@ En una primera instancia, filtraremos por el parámetro de fiabilidad y la neces
 
 
 ### Bugs relevantes
+
+Dentro de los bugs filtrados en el punto anterior, se encuentran los siguientes:
+
 ![](https://github.com/Chopan22/GRP-TheEmoticons-2024-PROYINF/blob/main/Images_Wiki/bugs-relevantes-software.png)
 
 
 ### Code smells
+
+
 ![](https://github.com/Chopan22/GRP-TheEmoticons-2024-PROYINF/blob/main/Images_Wiki/code-smells.png)
 
 
