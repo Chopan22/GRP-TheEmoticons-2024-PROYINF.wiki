@@ -62,6 +62,12 @@ El apartado de bug´s relevantes puede ser resuelto con el cambio del nombre del
 
 El apartado de "Code Smells" corresponde a que el botón referenciado no cuenta con una tecla para realizar la misma función que el click, dado el contexto de la aplicación, pensamos que no es necesario abordar este inconveniente.
 
+## Resultado Correción
+
+Se puede ver que una vez corregido lo indicado por Sonarqube en la primera ejecución de la inspección, desaparecen los inconvenientes mencionados en la ejecución de la re-inspección.
+
+![](https://github.com/Chopan22/GRP-TheEmoticons-2024-PROYINF/blob/main/Images_Wiki/resultado-correcion.png)
+
 
 
 
