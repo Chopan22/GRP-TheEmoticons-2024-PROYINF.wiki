@@ -51,8 +51,17 @@ Dentro de los bugs filtrados en el punto anterior, se encuentran los siguientes:
 
 ### Code smells
 
+El siguiente parámetro a utilizar para corregir los inconvenientes dados por Sonarqube corresponde a los "Code Smells" de mayor nivel, estos nos indican ciertas irregularidades en nuestro código que podrían provocar problemas en el futuro
 
 ![](https://github.com/Chopan22/GRP-TheEmoticons-2024-PROYINF/blob/main/Images_Wiki/code-smells.png)
+
+### Correción
+
+El apartado de bug´s relevantes puede ser resuelto con el cambio del nombre del archivo, dado que no se está utilizando "use" al inicio de un Hook en react. Esto implicará el cambio del nombre del archivo y su importación en el resto de archivos. Esto se debe hacer en los 3 archivos que menciona Sonarqube.
+
+
+El apartado de "Code Smells" corresponde a que el botón referenciado no cuenta con una tecla para realizar la misma función que el click, dado el contexto de la aplicación, pensamos que no es necesario abordar este inconveniente.
+
 
 
 
