@@ -29,5 +29,6 @@ Los elementos trabajados son los siguientes:
 - [Concerns](https://github.com/Chopan22/GRP-TheEmoticons-2024-PROYINF/wiki/Concerns)
 
 - [Iteración HU](https://github.com/Chopan22/GRP-TheEmoticons-2024-PROYINF/wiki/Iteración-HUs)
+- [JMeter](https://github.com/Chopan22/GRP-TheEmoticons-2024-PROYINF/wiki/JMeter)
 
 
