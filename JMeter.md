@@ -22,7 +22,6 @@ El gráfico presentado es un gráfico con los tiempos de respuesta del login gen
 - **GetHome**: Tiempo promedio de respuesta es **1,020 ms** (1.02 segundos).
 - **GetPatients**: Tiempo promedio es **931 ms** (0.93 segundos).
 
----
 
 ## Contexto del Test de Rendimiento
 ### Escenario de Prueba:
@@ -38,7 +37,7 @@ El gráfico presentado es un gráfico con los tiempos de respuesta del login gen
 - El endpoint `GetLogin` tiene un tiempo de respuesta significativamente más alto que los otros endpoints, indicando que el proceso de autenticación es más intensivo en recursos (posiblemente debido a validaciones o consultas a la base de datos).
 - Los endpoints `GetHome` y `GetPatients` tienen tiempos de respuesta más bajos, mostrando que las operaciones después del login son más eficientes.
 
----
+
 
 ## Interpretaciónes
 ### 1. Identificar cuellos de botella en el login:
@@ -47,6 +46,8 @@ El gráfico presentado es un gráfico con los tiempos de respuesta del login gen
 
 ### 2. Escalar los recursos del sistema:
 - Consideraramos un **escalado horizontal** (agregar más servidores) o **vertical** (mejorar la capacidad de los servidores) si la optimización del código no es suficiente.
+
+---
 
 
 ![Tabla Promedio tiempos de respuesta](https://github.com/Chopan22/GRP-TheEmoticons-2024-PROYINF/blob/main/image_2024-11-17_224142441.png)
