@@ -117,7 +117,7 @@ Ambas Historias de Usuario han sido mejoradas con progreso significativo en func
 - En la **HU 1**, se deben perfeccionar la organización de la interfaz y la implementación de filtros.
 - En la **HU 2**, es necesario trabajar en el manejo del orden cronológico de las imágenes almacenadas.
 
-Las mejoras realizadas ya representan un avance importante.  
+Algunas HU fueron subestimadas las cuales no fueron completadas del todo, se necesita una reevaluación de estas tanto en story points como dividirla en HU de menor cargar. Sin embargo, las HU hechas y las mejoradas, en su conjunto podemos decir que las mejoras realizadas ya representan un avance importante.  
 
 
 
