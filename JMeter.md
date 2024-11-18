@@ -7,7 +7,7 @@
 ![Tabla Promedio tiempos de respuesta](https://github.com/Chopan22/GRP-TheEmoticons-2024-PROYINF/blob/main/image_2024-11-17_224142441.png)
 
 ## Gráfico de barras
-El gráfico presentado es un **Aggregate Graph** generado por Apache JMeter, que mide los tiempos de respuesta promedio para diferentes endpoints o funcionalidades de tu proyecto bajo prueba de carga.
+El gráfico presentado es un gráfico con los tiempos de respuesta del login generado por Apache JMeter, que mide los tiempos de respuesta promedio para diferentes endpoints o funcionalidades de tu proyecto bajo prueba de carga.
 
 ### Ejes del gráfico:
 - **Eje X**: Diferentes funcionalidades o endpoints probados:
