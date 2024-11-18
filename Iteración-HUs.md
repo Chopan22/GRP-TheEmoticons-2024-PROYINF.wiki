@@ -101,7 +101,7 @@ La HU de **Login** se completó exitosamente, cumpliendo con todos los criterios
 2. **Progreso en los Criterios de Aceptación:**
    - **Criterio 1 (Almacenamiento de imágenes DICOM):**  
      - **Estado:** Implementado.  
-     - **Descripción:** El sistema almacena correctamente imágenes DICOM en la base de datos y las asocia con el paciente.
+     - **Descripción:** El sistema almacena correctamente imágenes DICOM en la base de datos y las asocia con el doctor correspondiente
 
 3. **Tiempo de Desarrollo:** 4 horas.
 
