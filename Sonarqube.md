@@ -37,14 +37,19 @@ Siguiendo la idea del punto anterior, consideraremos las recomendaciones de mayo
 ### Parámetros
 ![](https://github.com/Chopan22/GRP-TheEmoticons-2024-PROYINF/blob/main/Images_Wiki/parametro-filtro-js.png)
 
+
 ### reliability
 ![](https://github.com/Chopan22/GRP-TheEmoticons-2024-PROYINF/blob/main/Images_Wiki/reliability.png)
+
+
+### Bugs relevantes
+![](https://github.com/Chopan22/GRP-TheEmoticons-2024-PROYINF/blob/main/Images_Wiki/bugs-relevantes-software.png)
+
 
 ### Code smells
 ![](https://github.com/Chopan22/GRP-TheEmoticons-2024-PROYINF/blob/main/Images_Wiki/code-smells.png)
 
-### Bugs relevantes
-![](https://github.com/Chopan22/GRP-TheEmoticons-2024-PROYINF/blob/main/Images_Wiki/bugs-relevantes-software.png)
+
 
 
 
