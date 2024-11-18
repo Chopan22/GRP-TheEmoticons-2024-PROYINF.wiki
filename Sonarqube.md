@@ -37,6 +37,7 @@ Siguiendo la idea del punto anterior, consideraremos las recomendaciones de mayo
 ### Parámetros
 
 En una primera instancia, filtraremos por el parámetro de fiabilidad y la necesidad de solucionar los bugs que puedan ocasionar estos inconvenientes encontrados por el sistema.
+
 ![](https://github.com/Chopan22/GRP-TheEmoticons-2024-PROYINF/blob/main/Images_Wiki/parametro-filtro-js.png)
 
 
