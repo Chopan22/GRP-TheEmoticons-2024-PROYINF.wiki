@@ -60,8 +60,8 @@ La tabla muestra los resultados obtenidos durante las pruebas de carga realizada
 ### Explicación de las Columnas
 
 - **Label**: Nombre del endpoint probado durante la prueba de carga.
-- **# Samples**: Número total de muestras realizadas para cada endpoint. En este caso, se realizaron 530 pruebas para cada uno de los endpoints (`GetLogin`, `GetHome` y `GetPacientes`).
-- **Average**: Tiempo promedio de respuesta (en milisegundos) para cada endpoint. El promedio global para todas las pruebas es de 1803 ms.
+- **# Samples**: Número total de muestras realizadas para cada endpoint. En este caso, se realizaron 530  y 15.000 pruebas para cada uno de los endpoints (`GetLogin`, `GetHome` y `GetPacientes`).
+- **Average**: Tiempo promedio de respuesta (en milisegundos) para cada endpoint. El promedio global para todas las pruebas es de 1803 y 1923 ms.
 - **Min**: Tiempo mínimo de respuesta registrado (en milisegundos). Este valor representa el mejor tiempo de respuesta observado para cada endpoint.
 - **Max**: Tiempo máximo de respuesta registrado (en milisegundos). Es el peor tiempo de respuesta registrado durante las pruebas.
 - **Std. Dev.**: Desviación estándar del tiempo de respuesta (en milisegundos). Indica la variabilidad en los tiempos de respuesta para cada endpoint, con valores más altos representando mayor variabilidad.
@@ -69,7 +69,7 @@ La tabla muestra los resultados obtenidos durante las pruebas de carga realizada
 ### Análisis de Resultados
 
 1. **GetLogin**:
-   - Tiempo promedio de respuesta: 3459 ms, lo que indica un tiempo de respuesta relativamente alto comparado con otros endpoints.
+   - Tiempo promedio de respuesta: 3459 ms  y 1984 ms, lo que indica un tiempo de respuesta relativamente alto comparado con otros endpoints.
    - Variabilidad significativa con una desviación estándar de 914.68 ms, lo que sugiere que hay una inconsistencia en los tiempos de respuesta.
 
 2. **GetHome**:
@@ -116,10 +116,29 @@ La tabla muestra los resultados obtenidos durante las pruebas de carga realizada
 
 ---
 
+# Análisis del Gráfico de Tiempos de Respuesta
 
 
 ![Gráfico de tiempo de respuesta](https://github.com/Chopan22/GRP-TheEmoticons-2024-PROYINF/blob/main/image_2024-11-17_225122436.png)
 
 
+## **Contexto del Gráfico**
+1. **Ejes:**
+   - **Eje Y (vertical):** Representa el tiempo de respuesta en milisegundos (ms).
+   - **Eje X (horizontal):** Representa los momentos específicos en que las pruebas se realizaron.
+
+2. **Colores y Líneas:**
+   - Diferentes colores representan tiempos de respuesta para distintas funcionalidades o endpoints del sistema:
+     - **Login (azul oscuro):** Endpoint asociado al inicio de sesión.
+     - **Home (rojo):** Página principal.
+     - **Pacientes (verde):** Funcionalidad relacionada con la gestión de pacientes.
+
+3. **Comportamiento Observado:**
+   - Al inicio, el tiempo de respuesta del Login es significativamente alto (~4,500 ms).
+   - Los tiempos de respuesta se estabilizan posteriormente, aunque hay picos en las funcionalidades de **Home** y **Pacientes**
+
+
+## **Conclusión**
+El gráfico demuestra el comportamiento del sistema bajo carga. Creemos que el sistema muestra problemas de rendimiento en momentos específicos, posiblemente debido a alta concurrencia o a limitaciones en la infraestructura o el código. Estos resultados resaltan la necesidad de optimizar los endpoints probados, con especial énfasis en el Login, que parece ser el más afectado.
 
 
