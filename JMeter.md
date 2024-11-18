@@ -49,14 +49,16 @@ El gráfico presentado es un gráfico con los tiempos de respuesta del login gen
 
 ---
 
+### Descripciónes de las Tablas
+La tabla muestra los resultados obtenidos durante las pruebas de carga realizadas con Apache JMeter para evaluar el rendimiento de varios endpoints en la aplicación. A continuación, Se presentan dos conjuntos de resultados obtenidos de las pruebas de carga usando Apache JMeter:
+
 
 ![Tabla Promedio tiempos de respuesta](https://github.com/Chopan22/GRP-TheEmoticons-2024-PROYINF/blob/main/image_2024-11-17_224142441.png)
 ![Tabla Promedio tiempos de respuesta](https://github.com/Chopan22/GRP-TheEmoticons-2024-PROYINF/blob/main/image_2024-11-17_225016104.png)
 
 
 
-### Descripción de la Tabla
-La tabla muestra los resultados obtenidos durante las pruebas de carga realizadas con Apache JMeter para evaluar el rendimiento de varios endpoints en la aplicación. A continuación, se presenta un análisis detallado de cada columna:
+
 
 ### Explicación de las Columnas
 
