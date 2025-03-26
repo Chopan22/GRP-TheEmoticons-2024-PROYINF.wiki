@@ -2,15 +2,8 @@ En esta sección, exploraremos los riesgos identificados durante el desarrollo d
 
 # Riesgos Identificados para el Proyecto
 
-1. **Riesgo: Fallas de Seguridad en la Protección de Datos del Paciente**
-   - **Objetivo afectado**: Protección de la privacidad de datos del cliente.
-   - **Impacto**: Alto
-   - **Probabilidad de ocurrencia**: Alta
-   - **Medidas de mitigación**: Políticas de acceso basadas en roles.
-   - **Estado del riesgo**: Activo y no mitigado.
-
-2. **Riesgo: Mala Experiencia de Usuario (UX)**
-   - **Objetivo afectado**: Interfaz amigable y fácil de usar para profesionales de la salud.
+1. **Riesgo: Mala Experiencia de Usuario (UX)**
+   - **Objetivo afectado**: Interfaz amigable y fácil de usar para agricultores.
    - **Impacto**: Alto
    - **Probabilidad de ocurrencia**: Media
    - **Medidas de mitigación**: Iterar sobre el diseño basándose en el feedback de nuestro tutor y al profesor.
@@ -30,13 +23,6 @@ En esta sección, exploraremos los riesgos identificados durante el desarrollo d
    - **Medidas de mitigación**: Implementar un plan de gestión de proyectos con hitos claros, revisiones regulares del progreso, manejo efectivo de dependencias.
    - **Estado del riesgo**: No activo.
 
-5. **Riesgo: Retrasos en la Implementación del Buscador de Información**
-   - **Objetivo afectado**: Implementación del buscador para facilitar la búsqueda de información de las imágenes.
-   - **Impacto**: Medio
-   - **Probabilidad de ocurrencia**: Media
-   - **Medidas de mitigación**: Planificación detallada del desarrollo del buscador.
-   - **Estado del riesgo**: Activo y no mitigado.
-
 6. **Riesgo: Problemas de Comunicación en el Equipo de Desarrollo**
    - **Objetivo afectado**: Coordinación efectiva para cumplir con los objetivos y criterios de éxito.
    - **Impacto**: Medio
@@ -46,9 +32,7 @@ En esta sección, exploraremos los riesgos identificados durante el desarrollo d
 
 
 ## Orden de Riesgos por Impacto X Ocurrencia
-1. Fallas de seguridad en la protección de datos del Paciente.
-2. Mala experiencia de usuario (UX).
-3. Baja escalabilidad del sistema.
-4. Retrasos en las entregas de los Hitos.
-5. Retrasos en la implementación del buscador de información.
-6. Problemas de Comunicación en el Equipo de Desarrollo
+1. Mala experiencia de usuario (UX).
+2. Baja escalabilidad del sistema.
+3. Retrasos en las entregas de los Hitos.
+4. Problemas de Comunicación en el Equipo de Desarrollo
